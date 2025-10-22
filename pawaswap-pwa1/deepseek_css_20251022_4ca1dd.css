@@ -1,0 +1,137 @@
+/* Add to your existing styles */
+
+/* List Icon for View Toggle */
+.listIcon {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.listIconBar {
+  width: 14px;
+  height: 2px;
+  background-color: currentColor;
+  border-radius: 1px;
+}
+
+/* Auth Modal Specific */
+.authModalContent {
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 24px;
+  margin: 20px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.authAnimation {
+  margin: 32px 0;
+}
+
+.authAnimation .lucide {
+  width: 80px;
+  height: 80px;
+  color: #047857;
+}
+
+.authText {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.authSubtext {
+  font-size: 14px;
+  color: #6b7280;
+  text-align: center;
+}
+
+/* Success Modal Specific */
+.successModalContent {
+  background-color: #fff;
+  border-radius: 24px;
+  padding: 24px;
+  margin: 20px;
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+.successIcon {
+  margin: 32px 0;
+}
+
+.successIcon .lucide {
+  width: 80px;
+  height: 80px;
+  color: #22c55e;
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 8px;
+}
+
+.successSubtitle {
+  font-size: 16px;
+  color: #6b7280;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.successDetails {
+  background-color: #f9fafb;
+  border-radius: 12px;
+  padding: 16px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.successDetailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.successDetailLabel {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.successDetailValue {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.divider {
+  height: 1px;
+  background-color: #e5e7eb;
+  margin: 12px 0;
+}
+
+.transactionId {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+/* Screen Titles */
+.screenTitle {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.screenSubtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+/* Add the rest of your existing CSS styles here... */
